@@ -47,7 +47,7 @@ The report is saved as a Markdown file alongside your manuscript.
 ### Using uv (recommended — handles the virtual environment automatically)
 
 ```bash
-git clone https://github.com/<your-username>/local-peer-review.git
+git clone https://github.com/ansingh16/local-peer-review.git
 cd local-peer-review
 uv sync          # creates .venv and installs all dependencies
 ```
@@ -55,7 +55,7 @@ uv sync          # creates .venv and installs all dependencies
 ### Using pip
 
 ```bash
-git clone https://github.com/<your-username>/local-peer-review.git
+git clone https://github.com/ansingh16/local-peer-review.git
 cd local-peer-review
 pip install pypdf bibtexparser "openai>=1.0" rich python-docx
 ```
